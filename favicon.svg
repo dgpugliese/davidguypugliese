@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#0a1f3d"/>
+  <rect width="64" height="64" fill="#0E1210"/>
   <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central"
         font-family="Georgia, 'Cormorant Garamond', serif"
         font-size="30" font-weight="500"
-        fill="#d4b27e" letter-spacing="0">DGP</text>
+        fill="#D9B65E" letter-spacing="0">DGP</text>
 </svg>
